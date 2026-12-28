@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="598" viewBox="0 0 1300 598" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="1300" height="598" fill="#ffffff"/>
+<text x="40" y="52" font-size="30" font-weight="700" fill="#0f172a" text-anchor="start">A crash can leave half a schema change in PD</text><text x="40" y="86" font-size="20" font-weight="400" fill="#475569" text-anchor="start">Example: add the vertex label "person". This PR adds the PD side. The Server does not use it yet.</text>
+<text x="335" y="132" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">writes to PD</text>
+<text x="705" y="132" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">Raft log of PD</text>
+<text x="1090" y="132" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">stored after a crash</text>
+<rect x="24" y="148" width="1252" height="196" rx="10" fill="#f8fafc"/>
+<text x="44" y="240" font-size="24" font-weight="700" fill="#b42318" text-anchor="start">Today</text>
+<rect x="160" y="168" width="344" height="54" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="332.0" y="202.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">put VERTEX_LABEL/ID/1</text>
+<rect x="160" y="270" width="344" height="54" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="332.0" y="304.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">put VERTEX_LABEL/NAME/person</text>
+<line x1="512" y1="195" x2="568.0" y2="195.0" stroke="#475569" stroke-width="3"/><polygon points="583,195 568.0,203.0 568.0,187.0" fill="#475569"/>
+<rect x="595" y="168" width="220" height="54" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="705.0" y="202.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">entry 1</text>
+<line x1="827" y1="195" x2="893.0" y2="195.0" stroke="#475569" stroke-width="3"/><polygon points="908,195 893.0,203.0 893.0,187.0" fill="#475569"/>
+<rect x="920" y="168" width="340" height="54" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="1090.0" y="202.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">VERTEX_LABEL/ID/1</text>
+<line x1="160" y1="246" x2="815" y2="246" stroke="#b42318" stroke-width="3" stroke-dasharray="8 6"/>
+<text x="832" y="252" font-size="20" font-weight="700" fill="#b42318" text-anchor="start">crash</text>
+<line x1="512" y1="297" x2="568.0" y2="297.0" stroke="#475569" stroke-width="3" stroke-dasharray="8 6"/><polygon points="583,297 568.0,305.0 568.0,289.0" fill="#475569"/>
+<rect x="595" y="270" width="220" height="54" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="705.0" y="304.0" font-size="20" font-weight="400" fill="#b42318" text-anchor="middle">entry 2 is missing</text>
+<rect x="920" y="270" width="340" height="54" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="1090.0" y="304.0" font-size="20" font-weight="600" fill="#b42318" text-anchor="middle">no NAME/person</text>
+<line x1="827" y1="297" x2="893.0" y2="297.0" stroke="#475569" stroke-width="3" stroke-dasharray="8 6"/><polygon points="908,297 893.0,305.0 893.0,289.0" fill="#475569"/>
+<rect x="24" y="360" width="1252" height="180" rx="10" fill="#f8fafc"/>
+<text x="44" y="444" font-size="24" font-weight="700" fill="#067647" text-anchor="start">With txn</text>
+<rect x="160" y="380" width="344" height="140" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="332.0" y="418.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">txn</text><text x="332.0" y="444.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">VERTEX_LABEL/ID/1</text><text x="332.0" y="470.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">VERTEX_LABEL/NAME/person</text><text x="332.0" y="496.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">record of the graph</text>
+<line x1="512" y1="450" x2="568.0" y2="450.0" stroke="#475569" stroke-width="3"/><polygon points="583,450 568.0,458.0 568.0,442.0" fill="#475569"/>
+<rect x="595" y="415" width="220" height="70" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="705.0" y="457.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">one entry</text>
+<line x1="827" y1="450" x2="893.0" y2="450.0" stroke="#475569" stroke-width="3"/><polygon points="908,450 893.0,458.0 893.0,442.0" fill="#475569"/>
+<rect x="920" y="415" width="340" height="70" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="1090.0" y="457.7" font-size="22" font-weight="600" fill="#067647" text-anchor="middle">all three, or nothing</text>
+<text x="40" y="574" font-size="20" font-weight="400" fill="#475569" text-anchor="start">The record holds a revision. Later, Servers will use it to see that the schema has changed.</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="570" viewBox="0 0 1300 570" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="1300" height="570" fill="#ffffff"/>
+<text x="40" y="52" font-size="30" font-weight="700" fill="#0f172a" text-anchor="start">Range queries lost vertices: the clean-up job removed their correct index entry</text><text x="40" y="86" font-size="20" font-weight="400" fill="#475569" text-anchor="start">v1 was written twice, first with num: 1, then with num: 5. The old index entry stays until a range query meets it.</text>
+<text x="170" y="134" font-size="20" font-weight="600" fill="#475569" text-anchor="start">index on num</text>
+<text x="450" y="134" font-size="20" font-weight="600" fill="#475569" text-anchor="start">clean-up job after the query</text>
+<text x="830" y="134" font-size="20" font-weight="600" fill="#475569" text-anchor="start">index afterwards</text>
+<text x="1080" y="134" font-size="20" font-weight="600" fill="#475569" text-anchor="start">next P.gt(0)</text>
+<rect x="24" y="150" width="1252" height="176" rx="10" fill="#f8fafc"/>
+<text x="44" y="246" font-size="24" font-weight="700" fill="#b42318" text-anchor="start">Before</text>
+<rect x="170" y="184" width="200" height="46" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="270.0" y="214.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">1: v1 (old)</text>
+<rect x="170" y="242" width="200" height="46" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="270.0" y="272.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">5: v1</text>
+<line x1="378" y1="238" x2="427.0" y2="238.0" stroke="#475569" stroke-width="3"/><polygon points="442,238 427.0,246.0 427.0,230.0" fill="#475569"/>
+<rect x="450" y="212" width="300" height="52" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="600.0" y="245.0" font-size="20" font-weight="700" fill="#b42318" text-anchor="middle">removes 1 and 5</text>
+<text x="600" y="294" font-size="18" font-weight="600" fill="#b42318" text-anchor="middle">the running query added 5 to its list</text>
+<line x1="758" y1="238" x2="807.0" y2="238.0" stroke="#475569" stroke-width="3"/><polygon points="822,238 807.0,246.0 807.0,230.0" fill="#475569"/>
+<rect x="830" y="212" width="170" height="52" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="915.0" y="245.0" font-size="20" font-weight="700" fill="#b42318" text-anchor="middle">no entry</text>
+<line x1="1008" y1="238" x2="1057.0" y2="238.0" stroke="#475569" stroke-width="3"/><polygon points="1072,238 1057.0,246.0 1057.0,230.0" fill="#475569"/>
+<rect x="1080" y="212" width="176" height="52" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="1168.0" y="245.0" font-size="20" font-weight="700" fill="#b42318" text-anchor="middle">v1 is missing</text>
+<rect x="24" y="342" width="1252" height="176" rx="10" fill="#f8fafc"/>
+<text x="44" y="438" font-size="24" font-weight="700" fill="#067647" text-anchor="start">After</text>
+<rect x="170" y="376" width="200" height="46" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="270.0" y="406.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">1: v1 (old)</text>
+<rect x="170" y="434" width="200" height="46" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="270.0" y="464.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">5: v1</text>
+<line x1="378" y1="430" x2="427.0" y2="430.0" stroke="#475569" stroke-width="3"/><polygon points="442,430 427.0,438.0 427.0,422.0" fill="#475569"/>
+<rect x="450" y="404" width="300" height="52" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="600.0" y="437.0" font-size="20" font-weight="700" fill="#067647" text-anchor="middle">removes only 1</text>
+<text x="600" y="486" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">it reads v1 first: num is 5</text>
+<line x1="758" y1="430" x2="807.0" y2="430.0" stroke="#475569" stroke-width="3"/><polygon points="822,430 807.0,438.0 807.0,422.0" fill="#475569"/>
+<rect x="830" y="404" width="170" height="52" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="915.0" y="437.0" font-size="20" font-weight="700" fill="#067647" text-anchor="middle">5: v1</text>
+<line x1="1008" y1="430" x2="1057.0" y2="430.0" stroke="#475569" stroke-width="3"/><polygon points="1072,430 1057.0,438.0 1057.0,422.0" fill="#475569"/>
+<rect x="1080" y="404" width="176" height="52" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="1168.0" y="437.0" font-size="20" font-weight="700" fill="#067647" text-anchor="middle">finds v1</text>
+<text x="40" y="548" font-size="20" font-weight="400" fill="#475569" text-anchor="start">Measured on RocksDB, second P.gt query on an INT property, 2,500 vertices: 90 missing before, 0 after.</text>
+</svg>

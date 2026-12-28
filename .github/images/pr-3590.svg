@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="566" viewBox="0 0 1300 566" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="1300" height="566" fill="#ffffff"/>
+<text x="40" y="52" font-size="30" font-weight="700" fill="#0f172a" text-anchor="start">REST and Gremlin use the same rules for who can change what</text><text x="40" y="86" font-size="20" font-weight="400" fill="#475569" text-anchor="start">Both go through the auth manager. Shown for a setup with PD.</text>
+<rect x="40" y="232" width="190" height="70" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="135.0" y="274.7" font-size="22" font-weight="600" fill="#0f172a" text-anchor="middle">REST API</text>
+<rect x="40" y="382" width="190" height="70" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="135.0" y="424.7" font-size="22" font-weight="600" fill="#0f172a" text-anchor="middle">Gremlin</text>
+<line x1="240" y1="267" x2="305.4" y2="308.9" stroke="#475569" stroke-width="3"/><polygon points="318,317 301.1,315.6 309.7,302.2" fill="#475569"/>
+<line x1="240" y1="417" x2="305.4" y2="375.1" stroke="#475569" stroke-width="3"/><polygon points="318,367 309.7,381.8 301.1,368.4" fill="#475569"/>
+<rect x="330" y="112" width="946" height="430" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+<text x="350" y="168" font-size="22" font-weight="700" fill="#0f172a" text-anchor="start">auth manager</text>
+<text x="687.0" y="154" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">administrators,</text>
+<text x="687.0" y="180" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">white IP list</text>
+<text x="913.0" y="154" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">managers and</text>
+<text x="913.0" y="180" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">members of space A</text>
+<text x="1139.0" y="154" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">managers and</text>
+<text x="1139.0" y="180" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">members of space B</text>
+<text x="350" y="256" font-size="21" font-weight="600" fill="#0f172a" text-anchor="start">Administrator</text>
+<rect x="580" y="208" width="214" height="80" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="687.0" y="255.7" font-size="22" font-weight="600" fill="#067647" text-anchor="middle">yes</text>
+<rect x="806" y="208" width="214" height="80" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="913.0" y="255.7" font-size="22" font-weight="600" fill="#067647" text-anchor="middle">yes</text>
+<rect x="1032" y="208" width="214" height="80" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="1139.0" y="255.7" font-size="22" font-weight="600" fill="#067647" text-anchor="middle">yes</text>
+<text x="350" y="364" font-size="21" font-weight="600" fill="#0f172a" text-anchor="start">Manager of space A</text>
+<rect x="580" y="316" width="214" height="80" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="687.0" y="363.7" font-size="22" font-weight="600" fill="#0f172a" text-anchor="middle">no (403)</text>
+<rect x="806" y="316" width="214" height="80" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="913.0" y="363.7" font-size="22" font-weight="600" fill="#067647" text-anchor="middle">yes</text>
+<rect x="1032" y="316" width="214" height="80" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="1139.0" y="363.7" font-size="22" font-weight="600" fill="#0f172a" text-anchor="middle">no (403)</text>
+<text x="350" y="472" font-size="21" font-weight="600" fill="#0f172a" text-anchor="start">Other user</text>
+<rect x="580" y="424" width="214" height="80" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="687.0" y="471.7" font-size="22" font-weight="600" fill="#0f172a" text-anchor="middle">no (403)</text>
+<rect x="806" y="424" width="214" height="80" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="913.0" y="471.7" font-size="22" font-weight="600" fill="#0f172a" text-anchor="middle">no (403)</text>
+<rect x="1032" y="424" width="214" height="80" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="1139.0" y="471.7" font-size="22" font-weight="600" fill="#0f172a" text-anchor="middle">no (403)</text>
+</svg>

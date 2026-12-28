@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="564" viewBox="0 0 1300 564" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="1300" height="564" fill="#ffffff"/>
+<text x="40" y="52" font-size="30" font-weight="700" fill="#0f172a" text-anchor="start">A refused update was stored with the next good one</text><text x="40" y="86" font-size="20" font-weight="400" fill="#475569" text-anchor="start">Vertex "a" was read before, so it is in the cache. It has no txt yet.</text>
+<text x="290.0" y="132" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">1. update: 400</text>
+<text x="595.0" y="132" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">"a" in the cache</text>
+<text x="865.0" y="132" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">2. update: 200</text>
+<text x="1140.0" y="132" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">"a" on the disk</text>
+<rect x="24" y="148" width="1252" height="170" rx="10" fill="#f8fafc"/>
+<text x="44" y="231" font-size="24" font-weight="700" fill="#b42318" text-anchor="start">Before</text>
+<rect x="170" y="185" width="240" height="76" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="290.0" y="217.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">txt = "new"</text><text x="290.0" y="243.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">num = "no number"</text>
+<line x1="420" y1="223" x2="460.0" y2="223.0" stroke="#475569" stroke-width="3"/><polygon points="475,223 460.0,231.0 460.0,215.0" fill="#475569"/>
+<rect x="485" y="185" width="220" height="76" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="595.0" y="230.7" font-size="22" font-weight="600" fill="#b42318" text-anchor="middle">txt = "new"</text>
+<text x="595.0" y="289" font-size="18" font-weight="400" fill="#b42318" text-anchor="middle">everybody reads it</text>
+<line x1="715" y1="223" x2="755.0" y2="223.0" stroke="#475569" stroke-width="3"/><polygon points="770,223 755.0,231.0 755.0,215.0" fill="#475569"/>
+<rect x="780" y="185" width="170" height="76" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="865.0" y="230.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">note = "x"</text>
+<line x1="960" y1="223" x2="995.0" y2="223.0" stroke="#475569" stroke-width="3"/><polygon points="1010,223 995.0,231.0 995.0,215.0" fill="#475569"/>
+<rect x="1020" y="185" width="240" height="76" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="1140.0" y="216.7" font-size="22" font-weight="600" fill="#b42318" text-anchor="middle">txt = "new"</text><text x="1140.0" y="244.7" font-size="22" font-weight="600" fill="#b42318" text-anchor="middle">note = "x"</text>
+<rect x="24" y="334" width="1252" height="170" rx="10" fill="#f8fafc"/>
+<text x="44" y="417" font-size="24" font-weight="700" fill="#067647" text-anchor="start">After</text>
+<rect x="170" y="371" width="240" height="76" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="290.0" y="403.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">txt = "new"</text><text x="290.0" y="429.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">num = "no number"</text>
+<line x1="420" y1="409" x2="460.0" y2="409.0" stroke="#475569" stroke-width="3"/><polygon points="475,409 460.0,417.0 460.0,401.0" fill="#475569"/>
+<rect x="485" y="371" width="220" height="76" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="595.0" y="416.7" font-size="22" font-weight="600" fill="#067647" text-anchor="middle">no txt</text>
+<text x="595.0" y="475" font-size="18" font-weight="400" fill="#067647" text-anchor="middle">the change is taken back</text>
+<line x1="715" y1="409" x2="755.0" y2="409.0" stroke="#475569" stroke-width="3"/><polygon points="770,409 755.0,417.0 755.0,401.0" fill="#475569"/>
+<rect x="780" y="371" width="170" height="76" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="865.0" y="416.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">note = "x"</text>
+<line x1="960" y1="409" x2="995.0" y2="409.0" stroke="#475569" stroke-width="3"/><polygon points="1010,409 995.0,417.0 995.0,401.0" fill="#475569"/>
+<rect x="1020" y="371" width="240" height="76" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="1140.0" y="416.7" font-size="22" font-weight="600" fill="#067647" text-anchor="middle">note = "x"</text>
+<text x="40" y="540" font-size="20" font-weight="400" fill="#475569" text-anchor="start">An update changes the cached vertex first, and always writes the whole vertex.</text>
+</svg>

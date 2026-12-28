@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="506" viewBox="0 0 1300 506" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="1300" height="506" fill="#ffffff"/>
+<text x="40" y="52" font-size="30" font-weight="700" fill="#0f172a" text-anchor="start">graph.vertex(id) no longer builds a list, a map and a mapping iterator</text><text x="40" y="86" font-size="20" font-weight="400" fill="#475569" text-anchor="start">The same for one edge id. Several ids still use them.</text>
+<rect x="24" y="112" width="1252" height="150" rx="10" fill="#f8fafc"/>
+<text x="44" y="195" font-size="24" font-weight="700" fill="#b42318" text-anchor="start">Before</text>
+<rect x="160" y="149" width="96" height="76" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="208.0" y="194.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">one id</text>
+<line x1="264" y1="187" x2="273.0" y2="187.0" stroke="#475569" stroke-width="3"/><polygon points="288,187 273.0,195.0 273.0,179.0" fill="#475569"/>
+<rect x="296" y="149" width="140" height="76" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="366.0" y="181.0" font-size="20" font-weight="600" fill="#b42318" text-anchor="middle">list</text><text x="366.0" y="207.0" font-size="20" font-weight="600" fill="#b42318" text-anchor="middle">of 1 id</text>
+<line x1="444" y1="187" x2="453.0" y2="187.0" stroke="#475569" stroke-width="3"/><polygon points="468,187 453.0,195.0 453.0,179.0" fill="#475569"/>
+<rect x="476" y="149" width="236" height="76" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="594.0" y="181.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">look in transaction,</text><text x="594.0" y="207.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">then cache or store</text>
+<line x1="720" y1="187" x2="729.0" y2="187.0" stroke="#475569" stroke-width="3"/><polygon points="744,187 729.0,195.0 729.0,179.0" fill="#475569"/>
+<rect x="752" y="149" width="150" height="76" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="827.0" y="181.0" font-size="20" font-weight="600" fill="#b42318" text-anchor="middle">map</text><text x="827.0" y="207.0" font-size="20" font-weight="600" fill="#b42318" text-anchor="middle">of 1 vertex</text>
+<line x1="910" y1="187" x2="919.0" y2="187.0" stroke="#475569" stroke-width="3"/><polygon points="934,187 919.0,195.0 919.0,179.0" fill="#475569"/>
+<rect x="942" y="149" width="130" height="76" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="1007.0" y="181.0" font-size="20" font-weight="600" fill="#b42318" text-anchor="middle">mapping</text><text x="1007.0" y="207.0" font-size="20" font-weight="600" fill="#b42318" text-anchor="middle">iterator</text>
+<line x1="1080" y1="187" x2="1089.0" y2="187.0" stroke="#475569" stroke-width="3"/><polygon points="1104,187 1089.0,195.0 1089.0,179.0" fill="#475569"/>
+<rect x="1112" y="149" width="130" height="76" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="1177.0" y="194.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">vertex</text>
+<rect x="24" y="278" width="1252" height="150" rx="10" fill="#f8fafc"/>
+<text x="44" y="361" font-size="24" font-weight="700" fill="#067647" text-anchor="start">After</text>
+<rect x="160" y="315" width="96" height="76" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="208.0" y="360.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">one id</text>
+<rect x="476" y="315" width="236" height="76" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="594.0" y="347.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">look in transaction,</text><text x="594.0" y="373.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">then cache or store</text>
+<rect x="1112" y="315" width="130" height="76" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="1177.0" y="360.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">vertex</text>
+<line x1="264" y1="353" x2="453.0" y2="353.0" stroke="#067647" stroke-width="3"/><polygon points="468,353 453.0,361.0 453.0,345.0" fill="#067647"/>
+<line x1="720" y1="353" x2="1089.0" y2="353.0" stroke="#067647" stroke-width="3"/><polygon points="1104,353 1089.0,361.0 1089.0,345.0" fill="#067647"/>
+<text x="40" y="476" font-size="20" font-weight="400" fill="#475569" text-anchor="start">Memory backend, default cache, one thread:</text>
+<text x="450" y="476" font-size="20" font-weight="700" fill="#b42318" text-anchor="start">84.2 ns on master</text>
+<text x="640" y="476" font-size="20" font-weight="700" fill="#067647" text-anchor="start">22.5 ns with this PR</text>
+</svg>

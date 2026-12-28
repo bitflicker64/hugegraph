@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="750" viewBox="0 0 1300 750" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="1300" height="750" fill="#ffffff"/>
+<text x="40" y="52" font-size="30" font-weight="700" fill="#0f172a" text-anchor="start">A Store that was behind answered 200 with old data, now it catches up first</text><text x="40" y="86" font-size="20" font-weight="400" fill="#475569" text-anchor="start">A Server reads v1 right after the leader of its partition moved from Store 1 to Store 2.</text>
+<rect x="24" y="108" width="1252" height="250" rx="10" fill="#f8fafc"/>
+<text x="44" y="144" font-size="24" font-weight="700" fill="#b42318" text-anchor="start">Before</text>
+<rect x="44" y="164" width="150" height="68" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="119.0" y="205.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">Server</text>
+<line x1="200" y1="198" x2="333.0" y2="198.0" stroke="#475569" stroke-width="3"/><polygon points="348,198 333.0,206.0 333.0,190.0" fill="#475569"/><text x="274.0" y="184.0" font-size="18" font-weight="400" fill="#475569" text-anchor="middle">read v1</text>
+<rect x="356" y="164" width="200" height="68" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="456.0" y="192.0" font-size="20" font-weight="700" fill="#b42318" text-anchor="middle">Store 1</text><text x="456.0" y="218.0" font-size="20" font-weight="700" fill="#b42318" text-anchor="middle">num: 3</text>
+<line x1="562" y1="198" x2="1025.0" y2="198.0" stroke="#b42318" stroke-width="3"/><polygon points="1040,198 1025.0,206.0 1025.0,190.0" fill="#b42318"/>
+<rect x="1050" y="164" width="206" height="68" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="1153.0" y="192.0" font-size="20" font-weight="700" fill="#b42318" text-anchor="middle">answer 200</text><text x="1153.0" y="218.0" font-size="20" font-weight="700" fill="#b42318" text-anchor="middle">num: 3 (old)</text>
+<rect x="530" y="272" width="220" height="68" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="640.0" y="300.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">Store 2, leader now</text><text x="640.0" y="326.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">num: 4</text>
+<text x="770" y="312" font-size="20" font-weight="600" fill="#b42318" text-anchor="start">is not asked</text>
+<rect x="24" y="374" width="1252" height="316" rx="10" fill="#f8fafc"/>
+<text x="44" y="410" font-size="24" font-weight="700" fill="#067647" text-anchor="start">After</text>
+<rect x="44" y="430" width="150" height="68" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="119.0" y="471.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">Server</text>
+<line x1="200" y1="464" x2="333.0" y2="464.0" stroke="#475569" stroke-width="3"/><polygon points="348,464 333.0,472.0 333.0,456.0" fill="#475569"/><text x="274.0" y="450.0" font-size="18" font-weight="400" fill="#475569" text-anchor="middle">read v1</text>
+<rect x="356" y="430" width="200" height="68" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="456.0" y="458.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">Store 1</text><text x="456.0" y="484.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">num: 3</text>
+<line x1="562" y1="464" x2="699.0" y2="464.0" stroke="#067647" stroke-width="3"/><polygon points="714,464 699.0,472.0 699.0,456.0" fill="#067647"/><text x="638.0" y="450.0" font-size="18" font-weight="400" fill="#067647" text-anchor="middle">waits</text>
+<rect x="724" y="430" width="200" height="68" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="824.0" y="458.0" font-size="20" font-weight="700" fill="#067647" text-anchor="middle">Store 1</text><text x="824.0" y="484.0" font-size="20" font-weight="700" fill="#067647" text-anchor="middle">num: 4</text>
+<line x1="930" y1="464" x2="1025.0" y2="464.0" stroke="#067647" stroke-width="3"/><polygon points="1040,464 1025.0,472.0 1025.0,456.0" fill="#067647"/>
+<rect x="1050" y="430" width="206" height="68" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="1153.0" y="458.0" font-size="20" font-weight="700" fill="#067647" text-anchor="middle">answer 200</text><text x="1153.0" y="484.0" font-size="20" font-weight="700" fill="#067647" text-anchor="middle">num: 4</text>
+<rect x="530" y="554" width="220" height="68" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="640.0" y="582.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">Store 2, leader now</text><text x="640.0" y="608.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">num: 4</text>
+<line x1="480" y1="502" x2="547.1" y2="542.3" stroke="#067647" stroke-width="3"/><polygon points="560,550 543.0,549.1 551.3,535.4" fill="#067647"/>
+<text x="486" y="538" font-size="18" font-weight="600" fill="#067647" text-anchor="end">what is committed?</text>
+<line x1="720" y1="550" x2="787.1" y2="509.7" stroke="#067647" stroke-width="3"/><polygon points="800,502 791.3,516.6 783.0,502.9" fill="#067647"/>
+<text x="794" y="538" font-size="18" font-weight="600" fill="#067647" text-anchor="start">missing writes</text>
+<text x="640" y="664" font-size="20" font-weight="600" fill="#067647" text-anchor="middle">No leader confirms it in time: the read fails, no old data is sent.</text>
+<text x="40" y="726" font-size="20" font-weight="400" fill="#475569" text-anchor="start">Measured while Stores were stopped and started again: 7,137 of 36,925 answers wrong before, 0 of 16,396 after.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="638" viewBox="0 0 1300 638" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="1300" height="638" fill="#ffffff"/>
+<text x="40" y="52" font-size="30" font-weight="700" fill="#0f172a" text-anchor="start">A client can now see when a new graph works on every Server</text><text x="40" y="86" font-size="20" font-weight="400" fill="#475569" text-anchor="start">Each Server opens the new graph g by itself. The create call does not wait for the other Servers.</text>
+<text x="315" y="132" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">the client asks</text>
+<text x="685" y="132" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">the 3 Servers</text>
+<text x="1100" y="132" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">answer</text>
+<rect x="24" y="148" width="1252" height="196" rx="10" fill="#f8fafc"/>
+<text x="44" y="254" font-size="24" font-weight="700" fill="#b42318" text-anchor="start">Before</text>
+<rect x="550" y="164" width="270" height="46" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="685.0" y="194.0" font-size="20" font-weight="400" fill="#067647" text-anchor="middle">server-0: g is open</text>
+<rect x="550" y="220" width="270" height="46" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="685.0" y="250.0" font-size="20" font-weight="400" fill="#067647" text-anchor="middle">server-1: g is open</text>
+<rect x="550" y="276" width="270" height="46" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="685.0" y="306.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">server-2: opening g</text>
+<rect x="170" y="212" width="290" height="70" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="315.0" y="254.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">a Gremlin query on g</text>
+<line x1="472" y1="258" x2="524.8" y2="286.8" stroke="#475569" stroke-width="3"/><polygon points="538,294 521.0,293.8 528.7,279.8" fill="#475569"/>
+<line x1="832" y1="299" x2="913.9" y2="269.1" stroke="#475569" stroke-width="3"/><polygon points="928,264 916.6,276.7 911.2,261.6" fill="#475569"/>
+<rect x="940" y="212" width="320" height="70" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="1100.0" y="241.0" font-size="20" font-weight="600" fill="#b42318" text-anchor="middle">400</text><text x="1100.0" y="267.0" font-size="20" font-weight="600" fill="#b42318" text-anchor="middle">Could not rebind [g]</text>
+<rect x="24" y="360" width="1252" height="222" rx="10" fill="#f8fafc"/>
+<text x="44" y="479" font-size="24" font-weight="700" fill="#067647" text-anchor="start">After</text>
+<rect x="550" y="376" width="270" height="46" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="685.0" y="406.0" font-size="20" font-weight="400" fill="#067647" text-anchor="middle">server-0: READY</text>
+<rect x="550" y="432" width="270" height="46" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="685.0" y="462.0" font-size="20" font-weight="400" fill="#067647" text-anchor="middle">server-1: READY</text>
+<rect x="550" y="488" width="270" height="46" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="685.0" y="518.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">server-2: LOADING</text>
+<text x="685" y="566" font-size="18" font-weight="400" fill="#475569" text-anchor="middle">reports of the Servers, kept in PD</text>
+<rect x="170" y="436" width="290" height="70" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="315.0" y="478.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">GET .../graphs/g/status</text>
+<line x1="472" y1="471" x2="523.0" y2="471.0" stroke="#475569" stroke-width="3"/><polygon points="538,471 523.0,479.0 523.0,463.0" fill="#475569"/>
+<line x1="832" y1="455" x2="913.7" y2="429.5" stroke="#475569" stroke-width="3"/><polygon points="928,425 916.1,437.1 911.3,421.8" fill="#475569"/>
+<rect x="940" y="384" width="320" height="62" rx="8" fill="#fef3c7" stroke="#92400e" stroke-width="2"/><text x="1100.0" y="422.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">LOADING, 2 of 3 ready</text>
+<line x1="1100" y1="450" x2="1100.0" y2="485.0" stroke="#475569" stroke-width="3"/><polygon points="1100,500 1092.0,485.0 1108.0,485.0" fill="#475569"/>
+<text x="1122" y="482" font-size="18" font-weight="400" fill="#475569" text-anchor="start">later</text>
+<rect x="940" y="504" width="320" height="62" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="1100.0" y="542.0" font-size="20" font-weight="600" fill="#067647" text-anchor="middle">READY, 3 of 3: use g</text>
+<text x="40" y="614" font-size="20" font-weight="400" fill="#475569" text-anchor="start">One Server that could not open g makes the answer FAILED.</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="544" viewBox="0 0 1300 544" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="1300" height="544" fill="#ffffff"/>
+<text x="40" y="52" font-size="30" font-weight="700" fill="#0f172a" text-anchor="start">An expired PD key that nobody read again was never deleted</text><text x="40" y="86" font-size="20" font-weight="400" fill="#475569" text-anchor="start">Each key with a time limit has a marker with its end time. A cleanup reads the markers every second.</text>
+<text x="385" y="132" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">marker of ttl-test/a</text>
+<text x="785" y="132" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">the cleanup finds</text>
+<text x="1130" y="132" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">result</text>
+<rect x="24" y="148" width="1252" height="130" rx="10" fill="#f8fafc"/>
+<text x="44" y="221" font-size="24" font-weight="700" fill="#b42318" text-anchor="start">Before</text>
+<rect x="180" y="187" width="90" height="52" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="225.0" y="220.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">K@T@</text>
+<rect x="270" y="187" width="190" height="52" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="365.0" y="220.0" font-size="20" font-weight="600" fill="#b42318" text-anchor="middle">1729430000000@</text>
+<rect x="460" y="187" width="130" height="52" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="525.0" y="220.0" font-size="20" font-weight="600" fill="#b42318" text-anchor="middle">ttl-test/a</text>
+<line x1="602" y1="213" x2="643.0" y2="213.0" stroke="#475569" stroke-width="3"/><polygon points="658,213 643.0,221.0 643.0,205.0" fill="#475569"/>
+<rect x="670" y="175" width="230" height="76" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="785.0" y="207.0" font-size="20" font-weight="400" fill="#b42318" text-anchor="middle">a name that</text><text x="785.0" y="233.0" font-size="20" font-weight="400" fill="#b42318" text-anchor="middle">does not exist</text>
+<line x1="912" y1="213" x2="963.0" y2="213.0" stroke="#475569" stroke-width="3"/><polygon points="978,213 963.0,221.0 963.0,205.0" fill="#475569"/>
+<rect x="990" y="175" width="270" height="76" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="1125.0" y="207.0" font-size="20" font-weight="600" fill="#b42318" text-anchor="middle">ttl-test/a stays</text><text x="1125.0" y="233.0" font-size="20" font-weight="600" fill="#b42318" text-anchor="middle">only the marker goes</text>
+<rect x="24" y="294" width="1252" height="230" rx="10" fill="#f8fafc"/>
+<text x="44" y="417" font-size="24" font-weight="700" fill="#067647" text-anchor="start">After</text>
+<rect x="180" y="383" width="90" height="52" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="225.0" y="416.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">K@T@</text>
+<rect x="270" y="383" width="190" height="52" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="365.0" y="416.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">1729430000000@</text>
+<rect x="460" y="383" width="130" height="52" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="525.0" y="416.0" font-size="20" font-weight="600" fill="#067647" text-anchor="middle">ttl-test/a</text>
+<line x1="602" y1="400" x2="645.8" y2="368.7" stroke="#475569" stroke-width="3"/><polygon points="658,360 650.4,375.2 641.1,362.2" fill="#475569"/>
+<rect x="670" y="314" width="230" height="76" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="785.0" y="346.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">a value with the</text><text x="785.0" y="372.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">same end time</text>
+<line x1="912" y1="352" x2="963.0" y2="352.0" stroke="#475569" stroke-width="3"/><polygon points="978,352 963.0,360.0 963.0,344.0" fill="#475569"/>
+<rect x="990" y="314" width="270" height="76" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="1125.0" y="346.0" font-size="20" font-weight="600" fill="#067647" text-anchor="middle">ttl-test/a is deleted</text><text x="1125.0" y="372.0" font-size="20" font-weight="600" fill="#067647" text-anchor="middle">with its marker</text>
+<line x1="602" y1="418" x2="645.8" y2="449.3" stroke="#475569" stroke-width="3"/><polygon points="658,458 641.1,455.8 650.4,442.8" fill="#475569"/>
+<rect x="670" y="428" width="230" height="76" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="785.0" y="460.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">another end time:</text><text x="785.0" y="486.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">it was renewed</text>
+<line x1="912" y1="466" x2="963.0" y2="466.0" stroke="#475569" stroke-width="3"/><polygon points="978,466 963.0,474.0 963.0,458.0" fill="#475569"/>
+<rect x="990" y="428" width="270" height="76" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="1125.0" y="460.0" font-size="20" font-weight="600" fill="#067647" text-anchor="middle">ttl-test/a stays</text><text x="1125.0" y="486.0" font-size="20" font-weight="600" fill="#067647" text-anchor="middle">only the old marker goes</text>
+<text x="430" y="264" font-size="18" font-weight="600" fill="#b42318" text-anchor="middle">taken as the key</text>
+<text x="525" y="460" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">taken as the key</text>
+</svg>

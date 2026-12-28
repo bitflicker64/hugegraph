@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="544" viewBox="0 0 1300 544" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="1300" height="544" fill="#ffffff"/>
+<text x="40" y="52" font-size="30" font-weight="700" fill="#0f172a" text-anchor="start">A new PD leader could answer a read with an old value</text><text x="40" y="86" font-size="20" font-weight="400" fill="#475569" text-anchor="start">get and scanPrefix read the store of the leader. k was "old", then "new" was written.</text>
+<text x="270.0" y="132" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">old leader</text>
+<text x="570.0" y="132" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">new leader</text>
+<text x="880.0" y="132" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">get(k)</text>
+<text x="1170.0" y="132" font-size="20" font-weight="600" fill="#475569" text-anchor="middle">answer</text>
+<rect x="24" y="148" width="1252" height="160" rx="10" fill="#f8fafc"/>
+<text x="44" y="224" font-size="24" font-weight="700" fill="#b42318" text-anchor="start">Before</text>
+<rect x="170" y="180" width="200" height="72" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="270.0" y="210.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">k = "new"</text><text x="270.0" y="236.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">is confirmed</text>
+<line x1="380" y1="216" x2="435.0" y2="216.0" stroke="#475569" stroke-width="3"/><polygon points="450,216 435.0,224.0 435.0,208.0" fill="#475569"/>
+<rect x="460" y="180" width="220" height="72" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="570.0" y="210.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">store: k = "old"</text><text x="570.0" y="236.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">log: k = "new"</text>
+<text x="570.0" y="282" font-size="18" font-weight="400" fill="#475569" text-anchor="middle">not applied yet</text>
+<line x1="690" y1="216" x2="745.0" y2="216.0" stroke="#475569" stroke-width="3"/><polygon points="760,216 745.0,224.0 745.0,208.0" fill="#475569"/>
+<rect x="770" y="180" width="220" height="72" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="880.0" y="223.0" font-size="20" font-weight="600" fill="#b42318" text-anchor="middle">reads at once</text>
+<line x1="1000" y1="216" x2="1055.0" y2="216.0" stroke="#475569" stroke-width="3"/><polygon points="1070,216 1055.0,224.0 1055.0,208.0" fill="#475569"/>
+<rect x="1080" y="180" width="180" height="72" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="1170.0" y="223.0" font-size="20" font-weight="600" fill="#b42318" text-anchor="middle">"old"</text>
+<rect x="24" y="324" width="1252" height="160" rx="10" fill="#f8fafc"/>
+<text x="44" y="400" font-size="24" font-weight="700" fill="#067647" text-anchor="start">After</text>
+<rect x="170" y="356" width="200" height="72" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="270.0" y="386.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">k = "new"</text><text x="270.0" y="412.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">is confirmed</text>
+<line x1="380" y1="392" x2="435.0" y2="392.0" stroke="#475569" stroke-width="3"/><polygon points="450,392 435.0,400.0 435.0,384.0" fill="#475569"/>
+<rect x="460" y="356" width="220" height="72" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="570.0" y="386.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">store: k = "old"</text><text x="570.0" y="412.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">log: k = "new"</text>
+<text x="570.0" y="458" font-size="18" font-weight="400" fill="#475569" text-anchor="middle">not applied yet</text>
+<line x1="690" y1="392" x2="745.0" y2="392.0" stroke="#475569" stroke-width="3"/><polygon points="760,392 745.0,400.0 745.0,384.0" fill="#475569"/>
+<rect x="770" y="356" width="220" height="72" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="880.0" y="386.0" font-size="20" font-weight="600" fill="#067647" text-anchor="middle">waits for a</text><text x="880.0" y="412.0" font-size="20" font-weight="600" fill="#067647" text-anchor="middle">ReadIndex</text>
+<text x="880.0" y="458" font-size="18" font-weight="400" fill="#067647" text-anchor="middle">until k = "new" is applied</text>
+<line x1="1000" y1="392" x2="1055.0" y2="392.0" stroke="#475569" stroke-width="3"/><polygon points="1070,392 1055.0,400.0 1055.0,384.0" fill="#475569"/>
+<rect x="1080" y="356" width="180" height="72" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="1170.0" y="399.0" font-size="20" font-weight="600" fill="#067647" text-anchor="middle">"new"</text>
+<text x="40" y="520" font-size="20" font-weight="400" fill="#475569" text-anchor="start">No ReadIndex within raft.rpc-timeout (10 s by default): an error and no value.</text>
+</svg>

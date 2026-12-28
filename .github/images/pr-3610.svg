@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="656" viewBox="0 0 1300 656" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="1300" height="656" fill="#ffffff"/>
+<text x="40" y="52" font-size="30" font-weight="700" fill="#0f172a" text-anchor="start">A confirmed change was lost: Server B wrote back an old vertex from its cache</text><text x="40" y="86" font-size="20" font-weight="400" fill="#475569" text-anchor="start">On shared storage (HStore) the vertex and edge caches are now off by default.</text>
+<text x="190" y="130" font-size="20" font-weight="600" fill="#0f172a" text-anchor="start">1  Server B has read v1</text>
+<text x="560" y="130" font-size="20" font-weight="600" fill="#0f172a" text-anchor="start">2  Server A sets score 71</text>
+<text x="930" y="130" font-size="20" font-weight="600" fill="#0f172a" text-anchor="start">3  Server B sets city b</text>
+<rect x="24" y="148" width="1252" height="220" rx="10" fill="#f8fafc"/>
+<text x="44" y="184" font-size="24" font-weight="700" fill="#b42318" text-anchor="start">Before</text>
+<text x="44" y="236" font-size="20" font-weight="400" fill="#475569" text-anchor="start">Stores</text>
+<text x="44" y="328" font-size="20" font-weight="400" fill="#475569" text-anchor="start">Server B</text>
+<rect x="190" y="202" width="310" height="54" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="345.0" y="236.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">score 80, city a</text>
+<rect x="560" y="202" width="310" height="54" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="715.0" y="236.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">score 71, city a</text>
+<rect x="190" y="294" width="310" height="54" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="345.0" y="328.0" font-size="20" font-weight="700" fill="#b42318" text-anchor="middle">cache: score 80, city a</text>
+<rect x="930" y="202" width="310" height="54" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="1085.0" y="236.0" font-size="20" font-weight="700" fill="#b42318" text-anchor="middle">score 80, city b</text>
+<rect x="930" y="294" width="310" height="54" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="1085.0" y="328.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">changes its old copy</text>
+<line x1="1085" y1="290" x2="1085.0" y2="275.0" stroke="#b42318" stroke-width="3"/><polygon points="1085,260 1093.0,275.0 1077.0,275.0" fill="#b42318"/>
+<line x1="506" y1="321" x2="909.0" y2="321.0" stroke="#b42318" stroke-width="3"/><polygon points="924,321 909.0,329.0 909.0,313.0" fill="#b42318"/>
+<rect x="24" y="384" width="1252" height="220" rx="10" fill="#f8fafc"/>
+<text x="44" y="420" font-size="24" font-weight="700" fill="#067647" text-anchor="start">After</text>
+<text x="44" y="472" font-size="20" font-weight="400" fill="#475569" text-anchor="start">Stores</text>
+<text x="44" y="564" font-size="20" font-weight="400" fill="#475569" text-anchor="start">Server B</text>
+<rect x="190" y="438" width="310" height="54" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="345.0" y="472.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">score 80, city a</text>
+<rect x="560" y="438" width="310" height="54" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="715.0" y="472.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">score 71, city a</text>
+<rect x="190" y="530" width="310" height="54" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="345.0" y="564.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">keeps no copy</text>
+<rect x="930" y="438" width="310" height="54" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="1085.0" y="472.0" font-size="20" font-weight="700" fill="#067647" text-anchor="middle">score 71, city b</text>
+<rect x="930" y="530" width="310" height="54" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="1085.0" y="564.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">reads the Stores first</text>
+<line x1="1085" y1="526" x2="1085.0" y2="511.0" stroke="#067647" stroke-width="3"/><polygon points="1085,496 1093.0,511.0 1077.0,511.0" fill="#067647"/>
+<line x1="810" y1="496" x2="910.4" y2="543.6" stroke="#067647" stroke-width="3"/><polygon points="924,550 907.0,550.8 913.9,536.3" fill="#067647"/>
+<text x="40" y="634" font-size="20" font-weight="400" fill="#475569" text-anchor="start">Measured: one change lost in 20 of 20 rounds before, in 0 after.</text>
+</svg>

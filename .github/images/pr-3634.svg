@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="450" viewBox="0 0 1300 450" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="1300" height="450" fill="#ffffff"/>
+<text x="40" y="52" font-size="30" font-weight="700" fill="#0f172a" text-anchor="start">A Store that cannot restore its partitions now logs why it exits</text><text x="40" y="86" font-size="20" font-weight="400" fill="#475569" text-anchor="start">At its start a Store checks its partitions with PD. Example: PD has no shards for group 0.</text>
+<text x="150" y="130" font-size="20" font-weight="600" fill="#475569" text-anchor="start">log of the Store</text>
+<text x="1090" y="130" font-size="20" font-weight="600" fill="#475569" text-anchor="start">then</text>
+<rect x="24" y="146" width="1252" height="132" rx="10" fill="#f8fafc"/>
+<text x="44" y="220" font-size="24" font-weight="700" fill="#b42318" text-anchor="start">Before</text>
+<rect x="150" y="166" width="840" height="92" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2" stroke-dasharray="8 6"/><text x="570.0" y="219.7" font-size="22" font-weight="600" fill="#b42318" text-anchor="middle">a normal start, then a shutdown: no error, no reason</text>
+<line x1="1000" y1="212" x2="1065.0" y2="212.0" stroke="#475569" stroke-width="3"/><polygon points="1080,212 1065.0,220.0 1065.0,204.0" fill="#475569"/>
+<rect x="1090" y="166" width="166" height="92" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="1173.0" y="219.0" font-size="20" font-weight="600" fill="#0f172a" text-anchor="middle">exit code 0</text>
+<rect x="24" y="294" width="1252" height="132" rx="10" fill="#f8fafc"/>
+<text x="44" y="368" font-size="24" font-weight="700" fill="#067647" text-anchor="start">After</text>
+<rect x="150" y="314" width="840" height="92" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/>
+<text x="170" y="352" font-size="18" font-weight="600" fill="#067647" text-anchor="start">[ERROR] HgStoreEngine - Store 227748438975550766 exits, it can't restore its partitions</text>
+<text x="170" y="384" font-size="20" font-weight="600" fill="#067647" text-anchor="start">InvalidShardException: Invalid recovery shard group 0 from PD</text>
+<line x1="1000" y1="360" x2="1065.0" y2="360.0" stroke="#475569" stroke-width="3"/><polygon points="1080,360 1065.0,368.0 1065.0,352.0" fill="#475569"/>
+<rect x="1090" y="314" width="166" height="92" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="1173.0" y="367.0" font-size="20" font-weight="600" fill="#0f172a" text-anchor="middle">exit code 0</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="640" viewBox="0 0 1300 640" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+<rect width="1300" height="640" fill="#ffffff"/>
+<text x="40" y="52" font-size="30" font-weight="700" fill="#0f172a" text-anchor="start">A read put an old vertex back into the cache: a confirmed +1 was lost for good</text><text x="40" y="86" font-size="20" font-weight="400" fill="#475569" text-anchor="start">PUT /graph/vertices/batch  {"num": "SUM"}, +1.  Each request is answered with 200.</text>
+<text x="190" y="130" font-size="20" font-weight="600" fill="#0f172a" text-anchor="start">1  A read loads v1</text>
+<text x="460" y="130" font-size="20" font-weight="600" fill="#0f172a" text-anchor="start">2  A +1 commits</text>
+<text x="730" y="130" font-size="20" font-weight="600" fill="#0f172a" text-anchor="start">3  The read ends</text>
+<text x="1000" y="130" font-size="20" font-weight="600" fill="#0f172a" text-anchor="start">4  The next +1 commits</text>
+<rect x="24" y="148" width="1252" height="212" rx="10" fill="#f8fafc"/>
+<text x="44" y="182" font-size="24" font-weight="700" fill="#b42318" text-anchor="start">Before</text>
+<text x="44" y="228" font-size="20" font-weight="400" fill="#475569" text-anchor="start">Backend</text>
+<text x="44" y="322" font-size="20" font-weight="400" fill="#475569" text-anchor="start">Cache</text>
+<rect x="190" y="196" width="240" height="50" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="310.0" y="228.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">num: 3</text>
+<rect x="460" y="196" width="240" height="50" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="580.0" y="228.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">num: 4</text>
+<rect x="730" y="196" width="240" height="50" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="850.0" y="228.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">num: 4</text>
+<rect x="190" y="290" width="240" height="50" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="310.0" y="322.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">empty</text>
+<rect x="460" y="290" width="240" height="50" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="580.0" y="322.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">num: 4</text>
+<rect x="1000" y="196" width="240" height="50" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="1120.0" y="228.0" font-size="20" font-weight="700" fill="#b42318" text-anchor="middle">num: 4, not 5</text>
+<rect x="730" y="290" width="240" height="50" rx="8" fill="#fee2e2" stroke="#b42318" stroke-width="2"/><text x="850.0" y="322.0" font-size="20" font-weight="700" fill="#b42318" text-anchor="middle">num: 3 (old)</text>
+<line x1="380" y1="250" x2="775.1" y2="284.7" stroke="#b42318" stroke-width="3"/><polygon points="790,286 774.4,292.7 775.8,276.7" fill="#b42318"/>
+<line x1="920" y1="286" x2="1055.4" y2="253.5" stroke="#b42318" stroke-width="3"/><polygon points="1070,250 1057.3,261.3 1053.5,245.7" fill="#b42318"/>
+<text x="1056" y="284" font-size="20" font-weight="600" fill="#b42318" text-anchor="start">3 + 1 = 4</text>
+<rect x="24" y="376" width="1252" height="212" rx="10" fill="#f8fafc"/>
+<text x="44" y="410" font-size="24" font-weight="700" fill="#067647" text-anchor="start">After</text>
+<text x="44" y="456" font-size="20" font-weight="400" fill="#475569" text-anchor="start">Backend</text>
+<text x="44" y="550" font-size="20" font-weight="400" fill="#475569" text-anchor="start">Cache</text>
+<rect x="190" y="424" width="240" height="50" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="310.0" y="456.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">num: 3</text>
+<rect x="460" y="424" width="240" height="50" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="580.0" y="456.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">num: 4</text>
+<rect x="730" y="424" width="240" height="50" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/><text x="850.0" y="456.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">num: 4</text>
+<rect x="190" y="518" width="240" height="50" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="310.0" y="550.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">empty</text>
+<rect x="460" y="518" width="240" height="50" rx="8" fill="#ffffff" stroke="#475569" stroke-width="2"/><text x="580.0" y="550.0" font-size="20" font-weight="400" fill="#0f172a" text-anchor="middle">empty</text>
+<rect x="1000" y="424" width="240" height="50" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="1120.0" y="456.0" font-size="20" font-weight="700" fill="#067647" text-anchor="middle">num: 5</text>
+<rect x="730" y="518" width="240" height="50" rx="8" fill="#dcfce7" stroke="#067647" stroke-width="2"/><text x="850.0" y="550.0" font-size="20" font-weight="700" fill="#067647" text-anchor="middle">stays empty</text>
+<line x1="971" y1="449" x2="982.0" y2="449.0" stroke="#067647" stroke-width="3"/><polygon points="997,449 982.0,457.0 982.0,441.0" fill="#067647"/>
+<text x="1056" y="512" font-size="20" font-weight="600" fill="#067647" text-anchor="start">4 + 1 = 5</text>
+<text x="850.0" y="504" font-size="18" font-weight="600" fill="#067647" text-anchor="middle">v1 changed since step 1</text>
+<text x="40" y="622" font-size="20" font-weight="400" fill="#475569" text-anchor="start">Measured on RocksDB: 454 of 118,200 additions lost before, 0 of 119,700 after.</text>
+</svg>
